@@ -25,7 +25,7 @@
 <main>
 <article id="es" lang="es">
   <h1>Política de privacidad de WorkWarden</h1>
-  <p class="muted">Última actualización: 7 de diciembre de 2026</p>
+  <p class="muted">Última actualización: 23 de diciembre de 2026</p>
   <nav><a href="#es">Español</a><a href="#en">English</a></nav>
 
   <p>WorkWarden («la app») la desarrolla uLabs («nosotros»). Esta política explica qué datos trata la app y por qué.</p>
@@ -33,9 +33,9 @@
   <div class="summary">
     <h2>Resumen</h2>
     <ul>
-      <li>WorkWarden no tiene cuentas ni servidores propios.</li>
-      <li>Los datos sobre cómo usas tus apps <strong>se quedan en tu dispositivo</strong>: no los enviamos a nadie.</li>
-      <li>Los únicos datos que salen del dispositivo los recoge el SDK de anuncios de Google (AdMob) cuando <strong>tú decides</strong> ver un anuncio para ganar tiempo.</li>
+      <li>WorkWarden no tiene cuentas.</li>
+      <li>Los datos sobre cómo usas tus apps <strong>se quedan en tu dispositivo</strong>.</li>
+      <li>Solo salen del dispositivo: lo que recoge el SDK de anuncios de Google (AdMob) cuando <strong>tú decides</strong> ver un anuncio para ganar tiempo y, <strong>solo si te unes al estudio anónimo</strong>, cuatro tramos sobre tu semana.</li>
     </ul>
   </div>
 
@@ -47,6 +47,16 @@
     <li><strong>Lo que configuras</strong>: límites, grupos, horarios, modos de enfoque, ajustes, y el historial de uso diario y de sesiones de enfoque para las estadísticas.</li>
   </ul>
   <p>Todo esto se guarda solo en el almacenamiento privado de la app en tu dispositivo. No se sube a la nube (la copia de seguridad automática está desactivada) y no lo vemos nosotros ni terceros. Se borra al desinstalar la app o al borrar sus datos desde los ajustes del sistema.</p>
+
+  <h2>Estudio anónimo (opcional, desactivado por defecto)</h2>
+  <p>Si lo activas (en el resumen semanal o en <strong>Ajustes → Estudio anónimo</strong>), cada semana la app envía a nuestro servidor cuatro datos de la semana anterior, <strong>redondeados a un tramo</strong> (por ejemplo, «de 3 h a 3 h 30 min»): tiempo de pantalla medio al día, tiempo medio al día en apps limitadas, número de extensiones usadas y número de veces que abriste apps limitadas.</p>
+  <ul>
+    <li><strong>No se envía</strong> ninguna cuenta, nombre de app, identificador del dispositivo ni de publicidad, ni ningún valor exacto.</li>
+    <li>Junto a los tramos se envía un código que es el resumen (SHA-256) de un número aleatorio de la instalación y de la semana, solo para no contar dos veces la misma semana. Cambia cada semana, así que no permite relacionar unas semanas con otras, y el servidor lo borra a las tres semanas.</li>
+    <li>El servidor solo suma 1 al recuento de cada tramo y no guarda envíos individuales. Los recuentos se muestran a los usuarios únicamente para semanas con al menos 100 participantes.</li>
+    <li><strong>Proveedor</strong>: el servidor funciona en Cloudflare (Cloudflare, Inc.), que recibe tu dirección IP al enviar los datos, como cualquier conexión a internet. Nosotros no la guardamos. Política de Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</li>
+    <li><strong>Base legal</strong>: tu consentimiento. Puedes retirarlo cuando quieras desactivando la opción en Ajustes; desde ese momento no se envía nada más. Los tramos ya enviados no se pueden borrar porque nada los relaciona contigo.</li>
+  </ul>
 
   <h2>Anuncios (Google AdMob)</h2>
   <p>La app solo muestra anuncios <strong>bonificados</strong> cuando tú tocas el botón para ganar más tiempo. No hay anuncios en ningún otro sitio.</p>
@@ -70,16 +80,16 @@
 
 <article id="en" lang="en">
   <h1>WorkWarden Privacy Policy</h1>
-  <p class="muted">Last updated: December 7, 2026</p>
+  <p class="muted">Last updated: December 23, 2026</p>
 
   <p>WorkWarden ("the app") is developed by uLabs ("we"). This policy explains what data the app handles and why.</p>
 
   <div class="summary">
     <h2>Summary</h2>
     <ul>
-      <li>WorkWarden has no accounts and no servers of its own.</li>
-      <li>Data about how you use your apps <strong>stays on your device</strong>: we never send it to anyone.</li>
-      <li>The only data that leaves your device is collected by Google's ads SDK (AdMob) when <strong>you choose</strong> to watch an ad to earn more time.</li>
+      <li>WorkWarden has no accounts.</li>
+      <li>Data about how you use your apps <strong>stays on your device</strong>.</li>
+      <li>Only two things leave it: what Google's ads SDK (AdMob) collects when <strong>you choose</strong> to watch an ad to earn more time and, <strong>only if you join the anonymous study</strong>, four ranges about your week.</li>
     </ul>
   </div>
 
@@ -90,6 +100,16 @@
     <li><strong>What you configure</strong>: limits, groups, schedules, focus modes, settings, plus daily usage and focus history for the statistics.</li>
   </ul>
   <p>All of it is stored only in the app's private storage on your device. It is excluded from cloud backup and is not seen by us or any third party. It is deleted when you uninstall the app or clear its data in system settings.</p>
+
+  <h2>Anonymous study (optional, off by default)</h2>
+  <p>If you turn it on (in the weekly summary or <strong>Settings → Anonymous study</strong>), once a week the app sends our server four facts about the previous week, each <strong>rounded to a range</strong> (such as "3 h to 3 h 30 min"): average daily screen time, average daily time in limited apps, number of extensions used and number of times you opened limited apps.</p>
+  <ul>
+    <li><strong>Not sent</strong>: any account, app names, device or advertising IDs, or exact values.</li>
+    <li>Alongside the ranges goes a SHA-256 hash of a random install number and the week, used only to avoid counting a week twice. It changes every week, so weeks can't be linked, and the server deletes it after three weeks.</li>
+    <li>The server only adds one to the count of each range and keeps no individual reports. Counts are shown to users only for weeks with at least 100 participants.</li>
+    <li><strong>Provider</strong>: the server runs on Cloudflare (Cloudflare, Inc.), which receives your IP address while sending, like any internet connection. We don't store it. Cloudflare's policy: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</li>
+    <li><strong>Legal basis</strong>: your consent. You can withdraw it at any time in Settings; nothing more is sent afterwards. Ranges already sent can't be deleted because nothing links them to you.</li>
+  </ul>
 
   <h2>Ads (Google AdMob)</h2>
   <p>The app only shows <strong>rewarded</strong> ads, when you tap the button to earn more time. There are no ads anywhere else.</p>
